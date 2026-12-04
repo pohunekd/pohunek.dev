@@ -2,6 +2,15 @@
   "product": "autoreview",
   "releases": [
     {
+      "tag": "v0.10.0",
+      "version": "0.10.0",
+      "publishedAt": "2026-12-03T10:01:22Z",
+      "prerelease": false,
+      "url": "https://github.com/pohunekd/autoreview/releases/tag/v0.10.0",
+      "source": "release-notes",
+      "markdown": "autoreview 0.10.0 adds a reviewer protocol for Gemini models through the Antigravity CLI (`agy`). A policy reviewer can use `protocol: agy-structured`, and `autoreview profiles install --agent agy` writes its pohunek profile and adapter. The adapter runs agy in plan mode with a sandbox and refuses a checkout that carries agy project configuration.\n\n### What's new\n**Review with Gemini through agy.** Set `protocol: agy-structured` on a policy reviewer, on a pipeline with `checkout: base`, to review pull requests with Gemini models through the Antigravity CLI.\n**One command installs the agy profile.** `autoreview profiles install --agent agy` writes the pohunek profile and the adapter.\n**Guarded runs.** A checkout that holds agy hooks, MCP servers or plugins is refused with `review_project_config_refused`, and a diff of more than 262144 bytes is refused with `review_diff_too_large`, which is not retried.\n\n### Upgrading\nNothing to do. The agy reviewer is opt-in; existing policies and profiles keep working unchanged.\n\n### Full changelog\n\n#### Added\n\n- A policy reviewer can use `protocol: agy-structured` to review with Gemini models through the Antigravity CLI (`agy`), on a pipeline with `checkout: base`, and `autoreview profiles install --agent agy` writes its pohunek profile and adapter. The adapter runs agy in plan mode with a sandbox and deny rules for file reads, edits and shell commands, and refuses a checkout that holds agy hooks, MCP servers or plugins with the new `review_project_config_refused`. The adapter appends the diff to the request, and a change of more than 262144 bytes of diff is refused with the new `review_diff_too_large`, which is not retried. ([#590](https://github.com/pohunekd/autoreview/issues/590))"
+    },
+    {
       "tag": "v0.9.0",
       "version": "0.9.0",
       "publishedAt": "2026-11-28T13:58:04Z",
