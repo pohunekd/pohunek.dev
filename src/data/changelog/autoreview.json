@@ -2,6 +2,15 @@
   "product": "autoreview",
   "releases": [
     {
+      "tag": "v0.11.0",
+      "version": "0.11.0",
+      "publishedAt": "2026-12-08T13:27:10Z",
+      "prerelease": false,
+      "url": "https://github.com/pohunekd/autoreview/releases/tag/v0.11.0",
+      "source": "generated",
+      "markdown": "- Update serde_json to 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650 ([#599](https://github.com/pohunekd/autoreview/pull/599))\n- Return full reviewer summaries from review_detail and add review-detail command ([#597](https://github.com/pohunekd/autoreview/pull/597))\n- Update dependencies: patch and safe minor versions ([#601](https://github.com/pohunekd/autoreview/pull/601))"
+    },
+    {
       "tag": "v0.10.0",
       "version": "0.10.0",
       "publishedAt": "2026-12-03T10:01:22Z",
