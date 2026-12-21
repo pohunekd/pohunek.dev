@@ -2,6 +2,15 @@
   "product": "pohunek",
   "releases": [
     {
+      "tag": "v0.48.0",
+      "version": "0.48.0",
+      "publishedAt": "2026-12-21T18:47:20Z",
+      "prerelease": false,
+      "url": "https://github.com/zajca/pohunek/releases/tag/v0.48.0",
+      "source": "generated",
+      "markdown": "- xtask: refuse an unbounded core range in the core-floor stage (#2829) ([#2915](https://github.com/zajca/pohunek/pull/2915))\n- Runtime version probe: launch same-major releases past the tested bound (forward compatibility) ([#2918](https://github.com/zajca/pohunek/pull/2918))"
+    },
+    {
       "tag": "v0.47.0",
       "version": "0.47.0",
       "publishedAt": "2026-12-15T09:09:30Z",
