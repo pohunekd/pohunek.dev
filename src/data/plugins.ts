@@ -15,17 +15,7 @@ export const pluginIndex = pluginIndexView;
 
 export type { PendingPlugin };
 
-const officialPending: readonly PendingPlugin[] = [
-  {
-    packageId: 'pohunek.runtime.cline',
-    name: 'Cline',
-    runtime: 'cline',
-    tier: 'official',
-    description: 'Cline CLI. The plugin repository is public; its package is not admitted to the index yet.',
-    repository: 'https://github.com/pohunekd/plugin-cline',
-    repositoryLabel: 'pohunekd/plugin-cline',
-  },
-];
+const officialPending: readonly PendingPlugin[] = [];
 
 /** The pending rows the index does not admit yet; the page hides the section when this is empty. */
 export const pendingPlugins = pendingNotAdmitted(officialPending, pluginIndex);
