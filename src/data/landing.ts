@@ -87,9 +87,6 @@ const bundledAgents: Agent[] = [
 const bundledRuntimes = new Set(bundledAgents.map((agent) => agent.runtime));
 const pinnedCore = product('pohunek').version;
 
-/** Agents without a package or an adapter yet. */
-const plannedAgents: Agent[] = [{ name: 'OpenCode', status: 'planned', note: '2.x' }];
-
 /**
  * Bundled runtimes first, then every runtime package of the signed official plugin index and the
  * official plugin repositories awaiting admission, so an admitted plugin appears without an edit here.
@@ -100,7 +97,6 @@ const agents: Agent[] = [
 		.filter((plugin) => !bundledRuntimes.has(plugin.runtimeId ?? '') && coreAdmits(plugin.core, pinnedCore))
 		.map((plugin): Agent => ({ name: plugin.name, status: 'shipped', note: 'plugin' })),
 	...pendingPlugins.map((plugin): Agent => ({ name: plugin.name, status: 'in-progress', note: 'plugin, pending' })),
-	...plannedAgents,
 ];
 
 const hosts: Host[] = [

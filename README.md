@@ -149,8 +149,8 @@ bun scripts/sync-plugins.ts --update-snapshot
 ```
 
 `--index <file>` renders a local document without the network, and `bun test` covers the
-generator with a fixture index. `src/data/plugins.ts` also lists the official plugin
-repositories whose package is not admitted to the index yet (Cline); such a row moves into
+generator with a fixture index. `src/data/plugins.ts` also holds the official plugin
+repositories whose package is not admitted to the index yet; such a row moves into
 the generated table when its admission lands.
 
 ## Android screenshots

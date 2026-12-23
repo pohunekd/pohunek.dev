@@ -21,6 +21,10 @@ export const pluginPresentation: PluginPresentationMap = {
     name: 'Muse Code',
     description: "Meta's Muse Code terminal coding agent.",
   },
+  'pohunek.runtime.opencode': {
+    name: 'OpenCode',
+    description: 'OpenCode 2.x terminal coding agent.',
+  },
   'pohunek.context.assistant': {
     name: 'Assistant knowledge',
     description: 'The knowledge bundle behind the pohunek assistant command.',
